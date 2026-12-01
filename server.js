@@ -32,6 +32,10 @@ const server=http.createServer(async(req,res)=>{
  const fail=(message,status=400)=>send(status,{error:message});
  try{
  const url=new URL(req.url,'http://localhost');
+  if (url.pathname === '/googleb781c45ffb506b19.html') {
+  res.writeHead(200, {'Content-Type': 'text/html'});
+  return res.end('google-site-verification: googleb781c45ffb506b19.html');
+}
  if(!url.pathname.startsWith('/api/')){const files={'/':'index.html','/style.css':'style.css','/app.js':'app.js'};const file=files[url.pathname];if(!file){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':file.endsWith('.css')?'text/css':file.endsWith('.js')?'text/javascript':'text/html; charset=utf-8'});return res.end(SITE_FILES[file]);}
  prune();
  if(req.method==='GET'&&url.pathname==='/api/rooms')return send(200,[...rooms.values()].filter(r=>r.visibility==='public'&&!r.started&&r.players.length<r.max).map(r=>({code:r.code,name:r.name,league:r.league,max:r.max,count:r.players.length})));
