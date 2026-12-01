@@ -1,4 +1,4 @@
-EZAM / CricDraft v0.4
+EZAM / CricDraft v0.7
 =====================
 WINDOWS: Extract the entire ZIP. Open the ezam-v04 folder and double-click START EZAM.bat. Keep its black window open. It starts Node on a free port and opens the browser automatically. If not, copy the exact http://127.0.0.1:PORT address it prints. Requires Node.js LTS (18+), no npm install necessary.
 Manual start: npm start from the project folder; visit http://127.0.0.1:3000.
@@ -10,3 +10,6 @@ Multiplayer: create a public or private room, or join by room code. Each human c
 Online: deploy the contents of this project folder as a Node Web Service (e.g. Render), with build command npm install and start command npm start. PORT is supplied by the host. All players must visit the same deployed URL; localhost on two separate computers is not shared. ezam.net must be registered and connected separately. Rooms and game state are stored in memory and will disappear on server restart; this is a prototype and not an authenticated production service.
 
 Browser title: EZAM(PRACTISE TEST), including during gameplay. To deploy, upload the project contents (package.json, server.js, ipl.js and public folder) to the root of a GitHub repository, then create a Render Node web service connected to that repository. Use npm install and npm start. Once the public URL works, verify ownership in Google Search Console and request indexing. Google controls its displayed title and indexing.
+
+
+MADE BY ETHAN BOCK
