@@ -1,4 +1,4 @@
-EZAM / CricDraft v0.7
+EZAM / CricDraft v1.3
 =====================
 WINDOWS: Extract the entire ZIP. Open the ezam-v04 folder and double-click START EZAM.bat. Keep its black window open. It starts Node on a free port and opens the browser automatically. If not, copy the exact http://127.0.0.1:PORT address it prints. Requires Node.js LTS (18+), no npm install necessary.
 Manual start: npm start from the project folder; visit http://127.0.0.1:3000.
